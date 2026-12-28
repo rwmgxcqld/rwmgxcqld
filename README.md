@@ -1,16 +1,15 @@
-## Hi there 👋
+# 你好，我是何凯 👋
 
-<!--
-**rwmgxcqld/rwmgxcqld** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 我是谁
 
-Here are some ideas to get you started:
+我是何凯，西安电子科技大学计算机科学与技术学院的学生。我对开源协作和计算机系统实践很感兴趣，现在正从开源的使用者慢慢学着做一个参与者。
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 正在学什么
+
+这学期我在学习《开源软件开发实践》，也在补 Git 与 GitHub 协作、Linux 基础和 Python/C++ 编程。我正在练习读写代码、整理问题，以及通过 Issue 和 Pull Request 和社区沟通。
+
+## 本课程目标
+
+- 学会使用 Git 和 GitHub 管理一个自己的项目；
+- 能读懂开源项目的 README，并按许可证要求规范地使用和修改代码；
+- 尝试做一次有记录、可检查的小贡献，养成记录问题、尊重知识产权和遵守协作规则的习惯。
